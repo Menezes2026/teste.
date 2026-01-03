@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Luan | Natureza & Praia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>Luan</h1>
+        <p>Natureza, Praia e Liberdade</p>
+    </div>
+</header>
+
+<section>
+    <div class="card">
+        <h2>🌊 Praia do Rio de Janeiro</h2>
+        <p>
+            O Rio de Janeiro é conhecido por suas praias deslumbrantes, natureza exuberante
+            e paisagens que inspiram paz, liberdade e conexão com Deus e com a vida.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🌿 Conexão com a Natureza</h2>
+        <p>
+            Este site é apenas um exemplo para testes no GVOOP.
+            Aqui você pode experimentar layouts, textos e imagens.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 - Luan | Site de Teste</p>
+</footer>
+
+</body>
+</html>
